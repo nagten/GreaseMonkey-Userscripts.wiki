@@ -8,4 +8,6 @@ A userscript that adds functionality to [gathering.tweakers.net](https://gatheri
 
 # Animated screenshot
 
+Test url: https://gathering.tweakers.net/forum/list_messages/1611365
+
 ![](https://raw.githubusercontent.com/nagten/GreaseMonkey-Userscripts/master/images/GotIgnoreUserDemo.gif)
